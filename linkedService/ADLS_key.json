@@ -1,0 +1,10 @@
+{
+	"name": "ADLS_key",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://adls5501health.dfs.core.windows.net/"
+		}
+	}
+}
