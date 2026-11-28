@@ -1,0 +1,10 @@
+{
+	"name": "Key_AzureKeyVault",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://keyVaultHealthCare5501.vault.azure.net/"
+		}
+	}
+}
