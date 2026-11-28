@@ -1,1 +1,1 @@
-this repo is for Caresync project
+this repo is for Caresync data pipeline project
